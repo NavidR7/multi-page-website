@@ -6,27 +6,27 @@ A small multi-page website for a fictional independent parts trading and manufac
 
 Copilot Prompt 1:
 
-[fill in after you do it]
+[]
 
 Copilot Prompt 2:
 
-[fill in after you do it]
+[]
 
 Copilot Prompt 3:
 
-[fill in after you do it]
+[]
 
 One problem I encountered:
 
-[fill in after you do it]
+[]
 
 How I fixed it:
 
-[fill in after you do it]
+[]
 
 One change I made myself without Copilot:
 
-[fill in after you do it]
+[]
 
 ## Short answers
 
